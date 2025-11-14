@@ -1,0 +1,18 @@
+{
+  "name": "mern-testing-app",
+  "version": "1.0.0",
+  "description": "MERN Testing Assignment",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "test": "npm run test:client && npm run test:server",
+    "test:unit": "npm run test:unit:client && npm run test:unit:server",
+    "test:integration": "npm run test:integration:client && npm run test:integration:server",
+    "test:e2e": "cd client && npm run test:e2e",
+    "test:client": "cd client && npm test",
+    "test:server": "cd server && npm test",
+    "test:coverage": "cd client && npm run test:coverage && cd ../server && npm run test:coverage"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.9.6"
+  }
+}
